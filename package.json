@@ -1,0 +1,20 @@
+{
+  "name": "ebsi-vc-poc",
+  "version": "1.0.0",
+  "description": "",
+  "main": "create_did_document.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "body-parser": "^2.2.2",
+    "bs58": "^6.0.0",
+    "express": "^5.2.1",
+    "tweetnacl": "^1.0.3",
+    "uint8-to-hex": "^2.0.1"
+  }
+}
